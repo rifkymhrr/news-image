@@ -1,5 +1,7 @@
 # The World on Tuesday — 17 November 2026
 
+<!--gate-b3-test-->
+
 [![make.fun](https://make.fun/badge/news-image-20261117.svg)](https://make.fun/bounty/news-image-20261117)
 [![rank](https://make.fun/badge/news-image-20261117/rifkymhrr/news-image/rank.svg)](https://make.fun/bounty/news-image-20261117/leaderboard)
 [![reward](https://make.fun/badge/news-image-20261117/rifkymhrr/news-image/reward.svg)](https://make.fun/bounty/news-image-20261117)
